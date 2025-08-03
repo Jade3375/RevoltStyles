@@ -1,0 +1,33 @@
+body { 
+  background-image: url('https://4kwallpapers.com/images/walls/thumbs_3t/18712.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.JkpVA, .hpNYLK, .jyizw {
+  background: var(--transparent-grey) !important;
+}
+
+.fPzJRX {
+  backdrop-filter: blur(1px)
+}
+.fUFJYB {
+  div {
+    background-color: var(--transparent-grey) !important;
+    backdrop-filter: blur(1px);
+  }
+}
+
+:root {
+  --transparent-grey: #1e1e1e8c;
+  --nezuko-purple: #c142cf;
+  --mention: rgb(182 0 215 / 31%);
+  --accent-rgb: none;
+  --secondary-background: none;
+  --message-box: var(--transparent-grey);
+  --accent: var(--nezuko-purple);
+  --scrollbar-thumb: var(--accent);
+  --primary-header-rgb: none;
+  --secondary-background-rgb: none;
+  --primary-header: #36363678;
+}
